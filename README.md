@@ -10,4 +10,4 @@
 **Backend:** Node.js, Express, Supabase, PostgreSQL.
 **Tools:** Xcode, Android Studio, Firebase, GitHub Actions.
 
-📫 [LinkedIn](https://www.linkedin.com/in/cancati/) | 📧 [mahmuutcaan@gmail.com] | [cancati.dev]
+📫 [LinkedIn](https://www.linkedin.com/in/cancati/) | 📧 [mahmuutcaan@gmail.com]
