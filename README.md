@@ -1,5 +1,5 @@
 # Hi, I'm Can Çatı 👋
-### Software Engineer | React Native Specialist based in Poland 🇵🇱
+### Software Engineer | React Native Specialist based in Krakow 🇵🇱
 
 - ⚡️ **Available for immediate start (No notice period).**
 - 🛠 Expertise: React Native (Expo/CLI), TypeScript, Node.js,
